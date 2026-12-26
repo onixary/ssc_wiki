@@ -20,6 +20,7 @@ nav:
         - 可用指令: mod_content/commands.md
         - 可用配置项: mod_content/mod_config.md
         - 常见问题: mod_content/common_issues.md
+    - 附属模组: addons.md
     - 创建自定义形态: 
         - 概览: custom_forms/overview.md
         - 资源包/数据包结构: custom_forms/pack_example.md
